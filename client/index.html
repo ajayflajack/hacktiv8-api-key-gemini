@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Travel Buddy - AI Travel Consultant</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    ✈️
+                </div>
+
+                <div>
+                    <h2>Travel Buddy</h2>
+                    <span>AI Travel Consultant</span>
+                </div>
+            </div>
+
+            <div class="sidebar-content">
+
+                <div class="welcome-card">
+                    <div class="buddy-avatar">
+                        🌏
+                    </div>
+
+                    <h3>Hi, I'm Buddy!</h3>
+
+                    <p>
+                        Your friendly AI travel consultant.
+                        Let me help you plan your next adventure.
+                    </p>
+                </div>
+
+                <div class="quick-title">
+                    Explore
+                </div>
+
+                <button class="quick-option">
+                    🌴 Destination Recommendations
+                </button>
+
+                <button class="quick-option">
+                    🗺️ Create Travel Itinerary
+                </button>
+
+                <button class="quick-option">
+                    🍜 Local Food Recommendations
+                </button>
+
+                <button class="quick-option">
+                    🏨 Hotel Recommendations
+                </button>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <small>
+                    Powered by Gemini AI
+                </small>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+        <main class="chat-container">
+
+            <!-- Header -->
+            <header class="chat-header">
+
+                <div class="buddy-profile">
+
+                    <div class="avatar">
+                        🧳
+                    </div>
+
+                    <div class="buddy-info">
+                        <h1>Buddy</h1>
+
+                        <div class="online-status">
+                            <span class="status-dot"></span>
+                            Online · Travel Consultant
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="header-button" title="New conversation">
+                    ✨
+                </button>
+
+            </header>
+
+
+            <!-- Chat Area -->
+            <section
+                id="chat-box"
+                class="chat-box"
+            >
+
+                <!-- Welcome Message -->
+                <div class="message bot welcome-message">
+
+                    <div class="message-avatar">
+                        🧳
+                    </div>
+
+                    <div class="message-content">
+
+                        <div class="message-name">
+                            Buddy
+                        </div>
+
+                        <div class="message-text">
+                            <h3>Welcome to Travel Buddy! 🌏</h3>
+
+                            <p>
+                                I'm Buddy, your friendly AI travel consultant.
+                                I can help you discover destinations, create
+                                itineraries, find local food, and plan your
+                                next adventure.
+                            </p>
+
+                            <p>
+                                Where would you like to go? ✈️
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Input Area -->
+            <div class="input-container">
+
+                <form id="chat-form" class="chat-form">
+
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Ask Buddy about your next adventure..."
+                        autocomplete="off"
+                        required
+                    />
+
+                    <button
+                        type="submit"
+                        class="send-button"
+                        title="Send message"
+                    >
+                        ➤
+                    </button>
+
+                </form>
+
+                <div class="input-hint">
+                    Buddy can help you plan destinations, itineraries,
+                    local food, hotels, and more.
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
